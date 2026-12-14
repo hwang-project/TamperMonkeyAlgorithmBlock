@@ -1,0 +1,2 @@
+# TamperMonkeyAlgorithmBlock
+一个存放油猴脚本用于屏蔽常用网站算法推送的仓库
