@@ -1,2 +1,3 @@
 # TamperMonkeyAlgorithmBlock
 一个存放油猴脚本用于屏蔽常用网站算法推送的仓库
+绝大多数的脚本都是由DeepSeek完成。多次实验确认功能实现后上传。
